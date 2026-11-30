@@ -17,7 +17,7 @@ Projeto de Sistema web para gerenciamento de músicas, artistas, álbuns e playl
 <details>
 <summary><h2><strong>🚀 » Aplicação em Produção</strong></h2></summary>
 
-- **Frontend:** [gerenciador-musica.onrender.com](https://gerenciador-musica.onrender.com)
+- **Frontend:** [crotchet-music.onrender.com](https://crotchet-music.onrender.com)
 - **Backend:** [gerenciador-musica-1.onrender.com](https://gerenciador-musica-1.onrender.com)
 
 → Acesso ADMIN:  
